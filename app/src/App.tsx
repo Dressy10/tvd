@@ -12,6 +12,7 @@ import {
   Facebook,
   Mail
 } from 'lucide-react';
+import WhatsAppWidget from './components/WhatsAppWidget';
 import './App.css';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -809,6 +810,8 @@ function App() {
         </div>
       )}
       
+
+      <WhatsAppWidget />
     </div>
   );
 }
